@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ชุมชน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="https://cdn.discordapp.com/attachments/1142097784040849480/1418312507315195985/image-Photoroom.png?ex=68cda9f4&is=68cc5874&hm=6302583eafa53b55fd3ad2826ba9a7c13fe3367ee1c4fc4329db14f0c4260030&/50x50?text=LOGO" alt="Logo">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="index.html">หน้าแรก</a>
+            <a href="community.html">ชุมชน</a>
+        </nav>
+        <div class="user-actions">
+            <div id="logged-out-section">
+                <a href="login.html" class="btn btn-login">เข้าสู่ระบบ</a>
+                <a href="signup.html" class="btn btn-signup">สมัครสมาชิก</a>
+            </div>
+            <div id="logged-in-section" class="hidden">
+                <div class="username-container">
+                    <span id="username-display" class="username-display"></span>
+                    <div id="signout-dropdown" class="signout-dropdown hidden">
+                        <a href="#" id="signout-btn" class="btn btn-login" style="margin: 0;">ออกจากระบบ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="main-content">
+        <section class="community-section">
+            <h2 class="section-title">เลือกหมวดหมู่ชุมชน</h2>
+            <div class="category-grid">
+                <a href="topic.html?cat=video" class="category-card">
+                    <img src="https://cdn.discordapp.com/attachments/916751369355034674/1418310481873207357/image.png?ex=68cda811&is=68cc5691&hm=63c760b807b7d39656c7243d707c4bdbad2f4c4be3e2191113ab090dd8099842&/250x150?text=ตัดต่อวิดีโอ" alt="Video Editing">
+                    <h3>ตัดต่อวิดีโอ</h3>
+                </a>
+                <a href="topic.html?cat=photo" class="category-card">
+                    <img src="https://cdn.discordapp.com/attachments/916751369355034674/1418310651331219486/image.png?ex=68cda83a&is=68cc56ba&hm=9cb52292ea1f34808646b735cfc9a27c0eaf167b6036e20ebedf61c9b9202bda&/250x150?text=ตัดต่อรูป" alt="Photo Editing">
+                    <h3>ตัดต่อรูป</h3>
+                </a>
+                <a href="topic.html?cat=game" class="category-card">
+                    <img src="https://cdn.discordapp.com/attachments/916751369355034674/1418310820391157940/image.png?ex=68cda862&is=68cc56e2&hm=6648de57f7ae79aa74226b8531c231b67c0f238f710877bbeb9988e0f8413185&/250x150?text=ทำเกม" alt="Game Development">
+                    <h3>ทำเกม</h3>
+                </a>
+                <a href="topic.html?cat=web" class="category-card">
+                    <img src="https://cdn.discordapp.com/attachments/916751369355034674/1418310930823123034/image.png?ex=68cda87c&is=68cc56fc&hm=c8955cae1b59d9add9c9663ff377bb304e6713c8de38c70129acd8883f11878f&/250x150?text=ทำเว็บไซต์" alt="Web Development">
+                    <h3>ทำเว็บไซต์</h3>
+                </a>
+                <a href="topic.html?cat=3d" class="category-card">
+                    <img src="https://cdn.discordapp.com/attachments/916751369355034674/1418311083373887508/image.png?ex=68cda8a1&is=68cc5721&hm=c56dad4e2f800a32109acb14ac780455f4c310384d5f5580fe04f3796ac92fab&/250x150?text=ทำ3D" alt="3D Modeling">
+                    <h3>ทำ 3D</h3>
+                </a>
+                <a href="topic.html?cat=logo" class="category-card">
+                    <img src="https://cdn.discordapp.com/attachments/916751369355034674/1418311217130373237/image.png?ex=68cda8c1&is=68cc5741&hm=32bfda59397eea0826cf1fac58002a3d7721ea494eddad4042505ee22457f8f2&/250x150?text=ทำโลโก้" alt="Logo Design">
+                    <h3>ทำโลโก้</h3>
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2024 Your Website. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

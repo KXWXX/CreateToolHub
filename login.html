@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="https://cdn.discordapp.com/attachments/1142097784040849480/1418312507315195985/image-Photoroom.png?ex=68cda9f4&is=68cc5874&hm=6302583eafa53b55fd3ad2826ba9a7c13fe3367ee1c4fc4329db14f0c4260030&/50x50?text=LOGO" alt="Logo">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="index.html">หน้าแรก</a>
+            <a href="community.html">ชุมชน</a>
+        </nav>
+        <div class="user-actions">
+            <div id="logged-out-section">
+                <a href="login.html" class="btn btn-login">เข้าสู่ระบบ</a>
+                <a href="signup.html" class="btn btn-signup">สมัครสมาชิก</a>
+            </div>
+            <div id="logged-in-section" class="hidden">
+                <div class="username-container">
+                    <span id="username-display" class="username-display"></span>
+                    <div id="signout-dropdown" class="signout-dropdown hidden">
+                        <a href="#" id="signout-btn" class="btn btn-login" style="margin: 0;">ออกจากระบบ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="form-container">
+        <form id="login-form" class="form-box">
+            <h2>เข้าสู่ระบบ</h2>
+            <div class="input-group">
+                <label for="email">อีเมล</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">รหัสผ่าน</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="btn btn-submit">เข้าสู่ระบบ</button>
+            <div id="message" class="message"></div>
+            <p>ยังไม่มีบัญชี? <a href="signup.html">สมัครสมาชิก</a></p>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Your Website. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
